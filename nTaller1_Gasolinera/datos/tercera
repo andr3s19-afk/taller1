@@ -1,0 +1,13 @@
+tipo:disel:8000:40.0
+tipo:extra:21000:454.55
+tipo:corriente:14000:1000.0
+tipo:plus:16500:500.0
+surtidor:lucas:disel:0.0:extra:0.0:corriente:0.0:plus:0.0
+surtidor:neron:disel:0.0:extra:0.0:corriente:0.0:plus:0.0
+surtidor:neron:disel:0.0:extra:0.0:corriente:0.0:plus:0.0
+surtidor:mateo:disel:0.0:extra:0.0:corriente:0.0:plus:0.0
+empleado:felipe:0
+empleado:lucas:0
+empleado:mateo:0
+empleado:neron:0
+empleado:ramiro:0
